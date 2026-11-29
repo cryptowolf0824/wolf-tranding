@@ -1,10 +1,9 @@
 # Public strategy performance site (read-only)
 
-Static site that shows **accounts ①–⑮ / #1–#15** strategy PnL since onboard.
+Static site that shows **strategy history and aggregate PnL** since onboard. The public page does not show a per-account breakdown.
 
 - **No API keys, UIDs, account names, MCP ids, or exchange credentials**
 - **Read-only**: the page cannot place orders
-- **Holdings panels** (`positions.spot` / `positions.futures`) show the strategy book only. Never dump incidental non-stable wallet coins.
 - Auto-update = overwrite `data.json` (HTML stays put)
 
 ## What’s on the page
@@ -12,9 +11,8 @@ Static site that shows **accounts ①–⑮ / #1–#15** strategy PnL since onbo
 | Block | Content |
 | --- | --- |
 | KPI | Total equity, principal, net PnL, return %, strategy count, strategy net U |
-| Per-account | Ordinal only: onboard day, equity, principal, PnL, return %, strategy W/L |
+| Positions | Strategy futures and spot holdings only |
 | History | Open/close time (Asia/Shanghai), symbol, side, open/close price, PnL |
-| Holdings | Strategy book only: futures symbol + side + cost; spot symbol + cost. Empty when none. |
 | Notes | Public methodology + disclaimer |
 
 ## Local preview
@@ -88,7 +86,7 @@ Never commit `.env`, API keys, MCP tokens, or internal account maps into the pub
 
 ## Out of scope
 
-- Account ⑮
+- Per-account breakdown (not shown on the public page or in public data.json)
 - Live order placement
 - Discord posting (handled elsewhere)
 - Creating Cursor routines (parent agent does that)

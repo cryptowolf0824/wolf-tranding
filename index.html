@@ -4,8 +4,8 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <meta name="robots" content="noindex,nofollow"/>
-<meta name="description" content="Read-only public strategy performance summary. Ordinal accounts only. No credentials."/>
-<title>策略业绩公开页 · ①–⑮</title>
+<meta name="description" content="Read-only public strategy performance summary. Strategies and aggregate PnL only. No credentials."/>
+<title>策略业绩公开页</title>
 <style>
 :root {
   --bg:#0b1017; --bg2:#121a24; --card:#172131; --card2:#1c2a3d;
@@ -130,8 +130,8 @@ footer {
 <div class="wrap">
   <header class="hero">
     <div class="badge">Read-only · Auto-updated · No credentials</div>
-    <h1 id="title">策略业绩公开页 · 账户 ①–⑮</h1>
-    <p class="sub" id="subtitle">只读展示接入以来的汇总收益率、分户盈亏与历史策略明细。不含账户名、UID、API Key。</p>
+    <h1 id="title">策略业绩公开页</h1>
+    <p class="sub" id="subtitle">只读展示接入以来的策略明细与整体盈亏。不含账户名、UID、API Key。</p>
     <div class="meta">
       <span>时区 <strong>Asia/Shanghai</strong></span>
       <span>数据更新 <strong id="generated">—</strong></span>
@@ -152,29 +152,6 @@ footer {
       <div class="rows" id="spotBody"></div>
     </div>
   </div>
-
-  <section>
-    <h2>分户盈亏 <span class="count">①–⑮</span></h2>
-    <div class="card">
-      <table>
-        <thead>
-          <tr>
-            <th>#</th>
-            <th>接入日</th>
-            <th class="right">天数</th>
-            <th class="right">权益 U</th>
-            <th class="right">本金 U</th>
-            <th class="right">净盈亏 U</th>
-            <th class="right">收益率</th>
-            <th class="right">策略数</th>
-            <th class="right">策略净 U</th>
-            <th class="right">胜/负</th>
-          </tr>
-        </thead>
-        <tbody id="acctBody"></tbody>
-      </table>
-    </div>
-  </section>
 
   <section>
     <h2>
@@ -207,7 +184,6 @@ footer {
             <th class="right">涨跌%</th>
             <th class="right">盈亏 U</th>
             <th>结果</th>
-            <th>参与账户</th>
           </tr>
         </thead>
         <tbody id="stratBody"></tbody>
@@ -249,8 +225,8 @@ footer {
 
   function renderKpis(t) {
     const items = [
-      { lab:'合计权益', val: fmt(t.equity) + ' U' },
-      { lab:'合计本金', val: fmt(t.principal) + ' U' },
+      { lab:'权益', val: fmt(t.equity) + ' U' },
+      { lab:'本金', val: fmt(t.principal) + ' U' },
       { lab:'净盈亏', val: signFmt(t.net_pnl) + ' U', c: cls(t.net_pnl) },
       { lab:'收益率', val: signFmt(t.return_pct) + '%', c: cls(t.return_pct) },
       { lab:'策略数', val: String(t.n_strategies), hint: `胜 ${t.wins} / 负 ${t.losses}` },
@@ -264,23 +240,6 @@ footer {
       </div>`).join('');
   }
 
-  function renderAccounts(accounts) {
-    const rows = [...accounts].sort((a,b)=>a.id-b.id).map(a => `
-      <tr>
-        <td><span class="chip">${a.label}</span></td>
-        <td>${a.onboard || '—'}</td>
-        <td class="right">${a.days ?? '—'}</td>
-        <td class="right">${fmt(a.equity)}</td>
-        <td class="right">${fmt(a.principal)}</td>
-        <td class="right ${cls(a.pnl)}">${signFmt(a.pnl)}</td>
-        <td class="right ${cls(a.rate_pct)}">${signFmt(a.rate_pct)}%</td>
-        <td class="right">${a.n_strat}</td>
-        <td class="right ${cls(a.net_u)}">${signFmt(a.net_u)}</td>
-        <td class="right">${a.wins}/${a.losses}</td>
-      </tr>`).join('');
-    $('acctBody').innerHTML = rows;
-  }
-
   function filteredStrategies() {
     const q = ($('q').value || '').trim().toLowerCase();
     const side = $('sideFilter').value;
@@ -289,7 +248,7 @@ footer {
       if (side && s.side !== side) return false;
       if (result && s.result !== result) return false;
       if (!q) return true;
-      const hay = [s.symbol, s.base, s.label, s.side_cn, s.result_cn, (s.accounts_label||[]).join(' ')].join(' ').toLowerCase();
+      const hay = [s.symbol, s.base, s.label, s.side_cn, s.result_cn].join(' ').toLowerCase();
       return hay.includes(q);
     });
   }
@@ -308,8 +267,7 @@ footer {
         <td class="right ${cls(s.pct)}">${signFmt(s.pct, 2)}%</td>
         <td class="right ${cls(s.net_sum)}">${signFmt(s.net_sum, 4)}</td>
         <td><span class="chip ${s.result}">${s.result_cn || s.result}</span></td>
-        <td>${(s.accounts_label || s.accounts || []).join(' ')}</td>
-      </tr>`).join('') || `<tr><td colspan="10" class="muted">无匹配策略</td></tr>`;
+      </tr>`).join('') || `<tr><td colspan="9" class="muted">无匹配策略</td></tr>`;
   }
 
   function sideCn(side) {
@@ -357,7 +315,6 @@ footer {
       renderMeta(DATA);
       renderKpis(DATA.totals || {});
       renderPositions(DATA.positions || {});
-      renderAccounts(DATA.accounts || []);
       bind();
       renderStrategies();
     } catch (e) {
