@@ -1,26 +1,83 @@
 {
   "title": "Strategy Performance",
   "title_cn": "策略业绩公开页",
-  "generated_at": "2026-12-11T23:50:00.392484+08:00",
+  "generated_at": "2026-12-12T23:50:00.212636+08:00",
   "tz": "Asia/Shanghai",
   "display_rule": "strategies and aggregate PnL only; no account names, UIDs, API keys, or per-account breakdown",
   "disclaimer": "Read-only performance summary. Not financial advice. Not copy-trading signals. No API keys or account credentials are published.",
-  "position_status": "合约 BTC空@46759.28、GOOGL空@282.86、MSFT空@460.6、MU多@704.94、NVDA空@131.74；现货 rSNXX",
+  "position_status": "合约 ETH空@1457.14、GOOGL空@279.82、LINK空@7.2227、MSFT空@460.6、MU多@704.94、NVDA空@128.8、SKHY多@128.17、XAU空@3731.91；现货 rSNXX",
   "scope": {
     "note_cn": "本页只展示策略明细与整体盈亏，不展示分户"
   },
   "totals": {
-    "equity": 12011.57,
+    "equity": 12868.49,
     "principal": 28638.8,
-    "net_pnl": -16627.23,
-    "return_pct": -58.06,
-    "n_strategies": 353,
-    "strategy_net_u": -17749.9608,
-    "wins": 165,
-    "losses": 188,
+    "net_pnl": -15770.31,
+    "return_pct": -55.07,
+    "n_strategies": 356,
+    "strategy_net_u": -17755.5571,
+    "wins": 167,
+    "losses": 189,
     "flats": 0
   },
   "strategies": [
+    {
+      "symbol": "BTCUSDT",
+      "base": "BTC",
+      "side": "short",
+      "side_cn": "空",
+      "label": "BTC空",
+      "open_px": 46759.277777777774,
+      "close_px": 48262.72222222222,
+      "pct": -3.2153,
+      "net_sum": -29.454181,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 6,
+      "open_t": "12-11 18:30",
+      "close_t": "12-12 23:21",
+      "open_full": "2026-12-11 18:30:35",
+      "close_full": "2026-12-12 23:21:15"
+    },
+    {
+      "symbol": "NVDAUSDT",
+      "base": "NVDA",
+      "side": "short",
+      "side_cn": "空",
+      "label": "NVDA空",
+      "open_px": 131.91,
+      "close_px": 128.45,
+      "pct": 2.623,
+      "net_sum": 2.520702,
+      "result": "win",
+      "result_cn": "盈",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "12-10 22:45",
+      "close_t": "12-12 02:13",
+      "open_full": "2026-12-10 22:45:38",
+      "close_full": "2026-12-12 02:13:16"
+    },
+    {
+      "symbol": "NVDAUSDT",
+      "base": "NVDA",
+      "side": "short",
+      "side_cn": "空",
+      "label": "NVDA空",
+      "open_px": 131.7125,
+      "close_px": 128.11125,
+      "pct": 2.7342,
+      "net_sum": 21.337231,
+      "result": "win",
+      "result_cn": "盈",
+      "reason": "",
+      "n_legs": 5,
+      "open_t": "12-10 10:00",
+      "close_t": "12-12 02:09",
+      "open_full": "2026-12-10 10:00:33",
+      "close_full": "2026-12-12 02:09:34"
+    },
     {
       "symbol": "MUUSDT",
       "base": "MU",
@@ -6737,21 +6794,27 @@
     "不含账户名 / UID / API Key"
   ],
   "source_files": {
-    "strategies": "bitget-1-14-strategies-since-onboard-2026-12-11.json",
+    "strategies": "bitget-1-14-strategies-since-onboard-2026-12-12.json",
     "pnl": "account-since-onboard-pnl-latest.json"
   },
   "positions": {
-    "updated_at": "2026-12-11T23:50:00.392484+08:00",
+    "updated_at": "2026-12-12T23:50:00.212636+08:00",
     "futures": [
       {
-        "symbol": "BTC",
-        "cost": 46759.28,
+        "symbol": "ETH",
+        "cost": 1457.14,
         "side": "short",
         "side_cn": "空"
       },
       {
         "symbol": "GOOGL",
-        "cost": 282.86,
+        "cost": 279.82,
+        "side": "short",
+        "side_cn": "空"
+      },
+      {
+        "symbol": "LINK",
+        "cost": 7.2227,
         "side": "short",
         "side_cn": "空"
       },
@@ -6769,7 +6832,19 @@
       },
       {
         "symbol": "NVDA",
-        "cost": 131.74,
+        "cost": 128.8,
+        "side": "short",
+        "side_cn": "空"
+      },
+      {
+        "symbol": "SKHY",
+        "cost": 128.17,
+        "side": "long",
+        "side_cn": "多"
+      },
+      {
+        "symbol": "XAU",
+        "cost": 3731.91,
         "side": "short",
         "side_cn": "空"
       }
