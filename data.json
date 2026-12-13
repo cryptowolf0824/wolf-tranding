@@ -1,26 +1,45 @@
 {
   "title": "Strategy Performance",
   "title_cn": "策略业绩公开页",
-  "generated_at": "2026-12-12T23:50:00.212636+08:00",
+  "generated_at": "2026-12-13T23:50:06.428633+08:00",
   "tz": "Asia/Shanghai",
   "display_rule": "strategies and aggregate PnL only; no account names, UIDs, API keys, or per-account breakdown",
   "disclaimer": "Read-only performance summary. Not financial advice. Not copy-trading signals. No API keys or account credentials are published.",
-  "position_status": "合约 ETH空@1457.14、GOOGL空@279.82、LINK空@7.2227、MSFT空@460.6、MU多@704.94、NVDA空@128.8、SKHY多@128.17、XAU空@3731.91；现货 rSNXX",
+  "position_status": "合约 BTC空@47666.56、GOOGL空@278.84、LINK空@7.218、MSFT空@460.6、MU多@704.94、NVDA空@128.8、SKHY多@128.17、XAU空@3731.91；现货 rSNXX",
   "scope": {
     "note_cn": "本页只展示策略明细与整体盈亏，不展示分户"
   },
   "totals": {
-    "equity": 12868.49,
+    "equity": 12973.82,
     "principal": 28638.8,
-    "net_pnl": -15770.31,
-    "return_pct": -55.07,
-    "n_strategies": 356,
-    "strategy_net_u": -17755.5571,
+    "net_pnl": -15664.98,
+    "return_pct": -54.7,
+    "n_strategies": 357,
+    "strategy_net_u": -17770.204,
     "wins": 167,
-    "losses": 189,
+    "losses": 190,
     "flats": 0
   },
   "strategies": [
+    {
+      "symbol": "ETHUSDT",
+      "base": "ETH",
+      "side": "short",
+      "side_cn": "空",
+      "label": "ETH空",
+      "open_px": 1457.141052631579,
+      "close_px": 1494.0,
+      "pct": -2.5295,
+      "net_sum": -14.646906,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 4,
+      "open_t": "12-12 12:01",
+      "close_t": "12-13 13:01",
+      "open_full": "2026-12-12 12:01:10",
+      "close_full": "2026-12-13 13:01:27"
+    },
     {
       "symbol": "BTCUSDT",
       "base": "BTC",
@@ -6787,6 +6806,7 @@
     }
   ],
   "notes_public": [
+    "本次刷新 13/15 户权益。合计含历史值，仅为估算。历史数据日期 2026-11-15、2026-11-13",
     "本页只展示策略明细与整体盈亏，不展示分户",
     "净盈亏 = 当前权益 − 起算本金；策略净 U = 已平仓合约腿盈亏聚合",
     "现货持仓计入权益，但不计入合约策略净 U",
@@ -6794,27 +6814,27 @@
     "不含账户名 / UID / API Key"
   ],
   "source_files": {
-    "strategies": "bitget-1-14-strategies-since-onboard-2026-12-12.json",
+    "strategies": "bitget-1-14-strategies-since-onboard-2026-12-13.json",
     "pnl": "account-since-onboard-pnl-latest.json"
   },
   "positions": {
-    "updated_at": "2026-12-12T23:50:00.212636+08:00",
+    "updated_at": "2026-12-13T23:50:06.428633+08:00",
     "futures": [
       {
-        "symbol": "ETH",
-        "cost": 1457.14,
+        "symbol": "BTC",
+        "cost": 47666.56,
         "side": "short",
         "side_cn": "空"
       },
       {
         "symbol": "GOOGL",
-        "cost": 279.82,
+        "cost": 278.84,
         "side": "short",
         "side_cn": "空"
       },
       {
         "symbol": "LINK",
-        "cost": 7.2227,
+        "cost": 7.218,
         "side": "short",
         "side_cn": "空"
       },
