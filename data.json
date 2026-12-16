@@ -1,26 +1,140 @@
 {
   "title": "Strategy Performance",
   "title_cn": "策略业绩公开页",
-  "generated_at": "2026-12-15T23:50:09.654949+08:00",
+  "generated_at": "2026-12-16T23:50:08.350999+08:00",
   "tz": "Asia/Shanghai",
   "display_rule": "strategies and aggregate PnL only; no account names, UIDs, API keys, or per-account breakdown",
   "disclaimer": "Read-only performance summary. Not financial advice. Not copy-trading signals. No API keys or account credentials are published.",
-  "position_status": "合约 ETH多@1400.0、GOOGL空@270.05、LINK多@7.0、MU多@762.45、XAU空@3700.87；现货 rSNXX",
+  "position_status": "合约 ETH多@1400.0、LINK多@7.0、LINK空@7.0444、MSFT空@425.54、MU多@759.24、NVDA空@121.49、XAU空@3700.87；现货 rSNXX",
   "scope": {
     "note_cn": "本页只展示策略明细与整体盈亏，不展示分户"
   },
   "totals": {
-    "equity": 15799.03,
+    "equity": 14668.74,
     "principal": 28638.8,
-    "net_pnl": -12839.77,
-    "return_pct": -44.83,
-    "n_strategies": 380,
-    "strategy_net_u": -18298.6888,
-    "wins": 180,
-    "losses": 200,
+    "net_pnl": -13970.06,
+    "return_pct": -48.78,
+    "n_strategies": 385,
+    "strategy_net_u": -18309.9868,
+    "wins": 183,
+    "losses": 202,
     "flats": 0
   },
   "strategies": [
+    {
+      "symbol": "HYPEUSDT",
+      "base": "HYPE",
+      "side": "short",
+      "side_cn": "空",
+      "label": "HYPE空",
+      "open_px": 61.369123053551085,
+      "close_px": 63.07030763387771,
+      "pct": -2.7721,
+      "net_sum": -46.759803,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 6,
+      "open_t": "12-16 09:00",
+      "close_t": "12-16 11:22",
+      "open_full": "2026-12-16 09:00:48",
+      "close_full": "2026-12-16 11:22:00"
+    },
+    {
+      "symbol": "GOOGLUSDT",
+      "base": "GOOGL",
+      "side": "short",
+      "side_cn": "空",
+      "label": "GOOGL空",
+      "open_px": 270.05012048192776,
+      "close_px": 262.9978094194962,
+      "pct": 2.6115,
+      "net_sum": 61.698599,
+      "result": "win",
+      "result_cn": "盈",
+      "reason": "",
+      "n_legs": 7,
+      "open_t": "12-15 00:45",
+      "close_t": "12-16 07:00",
+      "open_full": "2026-12-15 00:45:32",
+      "close_full": "2026-12-16 07:00:42"
+    },
+    {
+      "symbol": "LINKUSDT",
+      "base": "LINK",
+      "side": "short",
+      "side_cn": "空",
+      "label": "LINK空",
+      "open_px": 7.0764032921810704,
+      "close_px": 7.031288065843622,
+      "pct": 0.6375,
+      "net_sum": 8.857019,
+      "result": "win",
+      "result_cn": "盈",
+      "reason": "",
+      "n_legs": 6,
+      "open_t": "12-16 02:15",
+      "close_t": "12-16 07:00",
+      "open_full": "2026-12-16 02:15:27",
+      "close_full": "2026-12-16 07:00:20"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "base": "BTC",
+      "side": "short",
+      "side_cn": "空",
+      "label": "BTC空",
+      "open_px": 45292.89228486647,
+      "close_px": 45045.37566765579,
+      "pct": 0.5465,
+      "net_sum": 6.51566,
+      "result": "win",
+      "result_cn": "盈",
+      "reason": "",
+      "n_legs": 4,
+      "open_t": "12-16 02:45",
+      "close_t": "12-16 07:00",
+      "open_full": "2026-12-16 02:45:52",
+      "close_full": "2026-12-16 07:00:04"
+    },
+    {
+      "symbol": "MUUSDT",
+      "base": "MU",
+      "side": "long",
+      "side_cn": "多",
+      "label": "MU多",
+      "open_px": 762.4478571428572,
+      "close_px": 743.72,
+      "pct": -2.4563,
+      "net_sum": -49.486735,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 7,
+      "open_t": "12-15 20:45",
+      "close_t": "12-16 04:57",
+      "open_full": "2026-12-15 20:45:40",
+      "close_full": "2026-12-16 04:57:21"
+    },
+    {
+      "symbol": "XAUUSDT",
+      "base": "XAU",
+      "side": "short",
+      "side_cn": "空",
+      "label": "XAU空",
+      "open_px": 3725.08037037037,
+      "close_px": 3689.4844444444443,
+      "pct": 0.9556,
+      "net_sum": 8.479579,
+      "result": "win",
+      "result_cn": "盈",
+      "reason": "",
+      "n_legs": 9,
+      "open_t": "12-12 09:30",
+      "close_t": "12-15 22:35",
+      "open_full": "2026-12-12 09:30:44",
+      "close_full": "2026-12-15 22:35:38"
+    },
     {
       "symbol": "XAUUSDT",
       "base": "XAU",
@@ -39,25 +153,6 @@
       "close_t": "12-15 22:35",
       "open_full": "2026-12-12 09:30:44",
       "close_full": "2026-12-15 22:35:38"
-    },
-    {
-      "symbol": "XAUUSDT",
-      "base": "XAU",
-      "side": "short",
-      "side_cn": "空",
-      "label": "XAU空",
-      "open_px": 3708.8599999999997,
-      "close_px": 3689.3650000000002,
-      "pct": 0.5256,
-      "net_sum": 0.602243,
-      "result": "win",
-      "result_cn": "盈",
-      "reason": "",
-      "n_legs": 2,
-      "open_t": "12-15 13:15",
-      "close_t": "12-15 22:35",
-      "open_full": "2026-12-15 13:15:38",
-      "close_full": "2026-12-15 22:35:35"
     },
     {
       "symbol": "MUUSDT",
@@ -7251,11 +7346,11 @@
     "不含账户名 / UID / API Key"
   ],
   "source_files": {
-    "strategies": "bitget-1-14-strategies-since-onboard-2026-12-15.json",
+    "strategies": "bitget-1-14-strategies-since-onboard-2026-12-16.json",
     "pnl": "account-since-onboard-pnl-latest.json"
   },
   "positions": {
-    "updated_at": "2026-12-15T23:50:09.654949+08:00",
+    "updated_at": "2026-12-16T23:50:08.350999+08:00",
     "futures": [
       {
         "symbol": "ETH",
@@ -7264,22 +7359,34 @@
         "side_cn": "多"
       },
       {
-        "symbol": "GOOGL",
-        "cost": 270.05,
-        "side": "short",
-        "side_cn": "空"
-      },
-      {
         "symbol": "LINK",
         "cost": 7.0,
         "side": "long",
         "side_cn": "多"
       },
       {
+        "symbol": "LINK",
+        "cost": 7.0444,
+        "side": "short",
+        "side_cn": "空"
+      },
+      {
+        "symbol": "MSFT",
+        "cost": 425.54,
+        "side": "short",
+        "side_cn": "空"
+      },
+      {
         "symbol": "MU",
-        "cost": 762.45,
+        "cost": 759.24,
         "side": "long",
         "side_cn": "多"
+      },
+      {
+        "symbol": "NVDA",
+        "cost": 121.49,
+        "side": "short",
+        "side_cn": "空"
       },
       {
         "symbol": "XAU",
