@@ -1,26 +1,121 @@
 {
   "title": "Strategy Performance",
   "title_cn": "策略业绩公开页",
-  "generated_at": "2026-12-18T23:50:03.745844+08:00",
+  "generated_at": "2026-12-19T23:50:05.392880+08:00",
   "tz": "Asia/Shanghai",
   "display_rule": "strategies and aggregate PnL only; no account names, UIDs, API keys, or per-account breakdown",
   "disclaimer": "Read-only performance summary. Not financial advice. Not copy-trading signals. No API keys or account credentials are published.",
-  "position_status": "合约 BTC空@44863.95、LINK多@7.0、LINK空@7.506、SKHY多@129.15、XAU空@3699.48；现货 rSNXX",
+  "position_status": "合约 LINK多@7.0、LINK空@8.006、MU多@800.14、SKHY多@129.15、XAU空@3699.48；现货 rSNXX",
   "scope": {
     "note_cn": "本页只展示策略明细与整体盈亏，不展示分户"
   },
   "totals": {
-    "equity": 17875.98,
+    "equity": 19752.28,
     "principal": 28638.8,
-    "net_pnl": -10762.82,
-    "return_pct": -37.58,
-    "n_strategies": 400,
-    "strategy_net_u": -18641.8846,
-    "wins": 188,
-    "losses": 212,
+    "net_pnl": -8886.52,
+    "return_pct": -31.03,
+    "n_strategies": 405,
+    "strategy_net_u": -18519.732,
+    "wins": 190,
+    "losses": 215,
     "flats": 0
   },
   "strategies": [
+    {
+      "symbol": "HYPEUSDT",
+      "base": "HYPE",
+      "side": "short",
+      "side_cn": "空",
+      "label": "HYPE空",
+      "open_px": 66.15050830713965,
+      "close_px": 65.74004894476874,
+      "pct": 0.6205,
+      "net_sum": 7.527362,
+      "result": "win",
+      "result_cn": "盈",
+      "reason": "",
+      "n_legs": 7,
+      "open_t": "12-19 12:46",
+      "close_t": "12-19 21:14",
+      "open_full": "2026-12-19 12:46:07",
+      "close_full": "2026-12-19 21:14:58"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "base": "BTC",
+      "side": "long",
+      "side_cn": "多",
+      "label": "BTC多",
+      "open_px": 46032.1,
+      "close_px": 46965.9,
+      "pct": 2.0286,
+      "net_sum": 255.657517,
+      "result": "win",
+      "result_cn": "盈",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "12-19 06:03",
+      "close_t": "12-19 10:00",
+      "open_full": "2026-12-19 06:03:01",
+      "close_full": "2026-12-19 10:00:37"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "base": "BTC",
+      "side": "short",
+      "side_cn": "空",
+      "label": "BTC空",
+      "open_px": 45476.799999999996,
+      "close_px": 47132.828716216216,
+      "pct": -3.6415,
+      "net_sum": -50.634782,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 6,
+      "open_t": "12-19 01:00",
+      "close_t": "12-19 09:35",
+      "open_full": "2026-12-19 01:00:30",
+      "close_full": "2026-12-19 09:35:27"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "base": "BTC",
+      "side": "short",
+      "side_cn": "空",
+      "label": "BTC空",
+      "open_px": 44863.946099290784,
+      "close_px": 45869.6,
+      "pct": -2.2416,
+      "net_sum": -29.801286,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 5,
+      "open_t": "12-18 22:45",
+      "close_t": "12-19 00:43",
+      "open_full": "2026-12-18 22:45:34",
+      "close_full": "2026-12-19 00:43:49"
+    },
+    {
+      "symbol": "LINKUSDT",
+      "base": "LINK",
+      "side": "short",
+      "side_cn": "空",
+      "label": "LINK空",
+      "open_px": 7.506,
+      "close_px": 7.828,
+      "pct": -4.2899,
+      "net_sum": -60.596179,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 6,
+      "open_t": "12-17 23:30",
+      "close_t": "12-19 00:43",
+      "open_full": "2026-12-17 23:30:25",
+      "close_full": "2026-12-19 00:43:47"
+    },
     {
       "symbol": "MUUSDT",
       "base": "MU",
@@ -7631,18 +7726,12 @@
     "不含账户名 / UID / API Key"
   ],
   "source_files": {
-    "strategies": "bitget-1-14-strategies-since-onboard-2026-12-18.json",
+    "strategies": "bitget-1-14-strategies-since-onboard-2026-12-19.json",
     "pnl": "account-since-onboard-pnl-latest.json"
   },
   "positions": {
-    "updated_at": "2026-12-18T23:50:03.745844+08:00",
+    "updated_at": "2026-12-19T23:50:05.392880+08:00",
     "futures": [
-      {
-        "symbol": "BTC",
-        "cost": 44863.95,
-        "side": "short",
-        "side_cn": "空"
-      },
       {
         "symbol": "LINK",
         "cost": 7.0,
@@ -7651,9 +7740,15 @@
       },
       {
         "symbol": "LINK",
-        "cost": 7.506,
+        "cost": 8.006,
         "side": "short",
         "side_cn": "空"
+      },
+      {
+        "symbol": "MU",
+        "cost": 800.14,
+        "side": "long",
+        "side_cn": "多"
       },
       {
         "symbol": "SKHY",
