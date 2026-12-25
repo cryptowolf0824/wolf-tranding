@@ -1,19 +1,19 @@
 {
   "title": "Strategy Performance",
   "title_cn": "策略业绩公开页",
-  "generated_at": "2026-12-24T23:50:03.262807+08:00",
+  "generated_at": "2026-12-25T23:50:00.567094+08:00",
   "tz": "Asia/Shanghai",
   "display_rule": "strategies and aggregate PnL only; no account names, UIDs, API keys, or per-account breakdown",
   "disclaimer": "Read-only performance summary. Not financial advice. Not copy-trading signals. No API keys or account credentials are published.",
-  "position_status": "合约 HYPE多@63.66；现货 rSNXX",
+  "position_status": "合约 AAVE多@97.13、HYPE多@63.66；现货 rSNXX",
   "scope": {
     "note_cn": "本页只展示策略明细与整体盈亏，不展示分户"
   },
   "totals": {
-    "equity": 19411.7,
+    "equity": 19153.1,
     "principal": 28638.8,
-    "net_pnl": -9227.1,
-    "return_pct": -32.22,
+    "net_pnl": -9485.7,
+    "return_pct": -33.12,
     "n_strategies": 451,
     "strategy_net_u": -19594.838,
     "wins": 212,
@@ -8600,12 +8600,18 @@
     "不含账户名 / UID / API Key"
   ],
   "source_files": {
-    "strategies": "bitget-1-14-strategies-since-onboard-2026-12-24.json",
+    "strategies": "bitget-1-14-strategies-since-onboard-2026-12-25.json",
     "pnl": "account-since-onboard-pnl-latest.json"
   },
   "positions": {
-    "updated_at": "2026-12-24T23:50:03.262807+08:00",
+    "updated_at": "2026-12-25T23:50:00.567094+08:00",
     "futures": [
+      {
+        "symbol": "AAVE",
+        "cost": 97.13,
+        "side": "long",
+        "side_cn": "多"
+      },
       {
         "symbol": "HYPE",
         "cost": 63.66,
