@@ -1,7 +1,7 @@
 {
   "title": "Strategy Performance",
   "title_cn": "策略业绩公开页",
-  "generated_at": "2026-12-25T23:50:00.567094+08:00",
+  "generated_at": "2026-12-26T23:50:00.907362+08:00",
   "tz": "Asia/Shanghai",
   "display_rule": "strategies and aggregate PnL only; no account names, UIDs, API keys, or per-account breakdown",
   "disclaimer": "Read-only performance summary. Not financial advice. Not copy-trading signals. No API keys or account credentials are published.",
@@ -10,10 +10,10 @@
     "note_cn": "本页只展示策略明细与整体盈亏，不展示分户"
   },
   "totals": {
-    "equity": 19153.1,
+    "equity": 19256.13,
     "principal": 28638.8,
-    "net_pnl": -9485.7,
-    "return_pct": -33.12,
+    "net_pnl": -9382.67,
+    "return_pct": -32.76,
     "n_strategies": 451,
     "strategy_net_u": -19594.838,
     "wins": 212,
@@ -8600,11 +8600,11 @@
     "不含账户名 / UID / API Key"
   ],
   "source_files": {
-    "strategies": "bitget-1-14-strategies-since-onboard-2026-12-25.json",
+    "strategies": "bitget-1-14-strategies-since-onboard-2026-12-26.json",
     "pnl": "account-since-onboard-pnl-latest.json"
   },
   "positions": {
-    "updated_at": "2026-12-25T23:50:00.567094+08:00",
+    "updated_at": "2026-12-26T23:50:00.907362+08:00",
     "futures": [
       {
         "symbol": "AAVE",
