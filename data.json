@@ -1,26 +1,45 @@
 {
   "title": "Strategy Performance",
   "title_cn": "策略业绩公开页",
-  "generated_at": "2026-12-29T23:50:00.907146+08:00",
+  "generated_at": "2026-12-30T23:50:00.920059+08:00",
   "tz": "Asia/Shanghai",
   "display_rule": "strategies and aggregate PnL only; no account names, UIDs, API keys, or per-account breakdown",
   "disclaimer": "Read-only performance summary. Not financial advice. Not copy-trading signals. No API keys or account credentials are published.",
-  "position_status": "合约 AAVE多@96.78、HYPE多@63.64；现货 rSNXX",
+  "position_status": "合约 AAVE多@97.13、HYPE多@63.64；现货 rSNXX",
   "scope": {
     "note_cn": "本页只展示策略明细与整体盈亏，不展示分户"
   },
   "totals": {
-    "equity": 18777.61,
+    "equity": 18761.34,
     "principal": 28638.8,
-    "net_pnl": -9861.19,
-    "return_pct": -34.43,
-    "n_strategies": 454,
-    "strategy_net_u": -19498.1989,
-    "wins": 215,
+    "net_pnl": -9877.46,
+    "return_pct": -34.49,
+    "n_strategies": 455,
+    "strategy_net_u": -19496.3344,
+    "wins": 216,
     "losses": 239,
     "flats": 0
   },
   "strategies": [
+    {
+      "symbol": "AAVEUSDT",
+      "base": "AAVE",
+      "side": "long",
+      "side_cn": "多",
+      "label": "AAVE多",
+      "open_px": 92.2,
+      "close_px": 94.13,
+      "pct": 2.0933,
+      "net_sum": 1.864522,
+      "result": "win",
+      "result_cn": "盈",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "12-28 23:40",
+      "close_t": "12-30 01:43",
+      "open_full": "2026-12-28 23:40:51",
+      "close_full": "2026-12-30 01:43:45"
+    },
     {
       "symbol": "HYPEUSDT",
       "base": "HYPE",
@@ -8657,15 +8676,15 @@
     "不含账户名 / UID / API Key"
   ],
   "source_files": {
-    "strategies": "bitget-1-14-strategies-since-onboard-2026-12-29.json",
+    "strategies": "bitget-1-14-strategies-since-onboard-2026-12-30.json",
     "pnl": "account-since-onboard-pnl-latest.json"
   },
   "positions": {
-    "updated_at": "2026-12-29T23:50:00.907146+08:00",
+    "updated_at": "2026-12-30T23:50:00.920059+08:00",
     "futures": [
       {
         "symbol": "AAVE",
-        "cost": 96.78,
+        "cost": 97.13,
         "side": "long",
         "side_cn": "多"
       },
