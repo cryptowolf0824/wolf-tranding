@@ -1,26 +1,83 @@
 {
   "title": "Strategy Performance",
   "title_cn": "策略业绩公开页",
-  "generated_at": "2026-12-30T23:50:00.920059+08:00",
+  "generated_at": "2026-12-31T23:50:00.923039+08:00",
   "tz": "Asia/Shanghai",
   "display_rule": "strategies and aggregate PnL only; no account names, UIDs, API keys, or per-account breakdown",
   "disclaimer": "Read-only performance summary. Not financial advice. Not copy-trading signals. No API keys or account credentials are published.",
-  "position_status": "合约 AAVE多@97.13、HYPE多@63.64；现货 rSNXX",
+  "position_status": "合约 HYPE多@63.72、LINK空@7.6816；现货 rSNXX",
   "scope": {
     "note_cn": "本页只展示策略明细与整体盈亏，不展示分户"
   },
   "totals": {
-    "equity": 18761.34,
+    "equity": 19278.73,
     "principal": 28638.8,
-    "net_pnl": -9877.46,
-    "return_pct": -34.49,
-    "n_strategies": 455,
-    "strategy_net_u": -19496.3344,
-    "wins": 216,
-    "losses": 239,
+    "net_pnl": -9360.07,
+    "return_pct": -32.68,
+    "n_strategies": 458,
+    "strategy_net_u": -19598.3492,
+    "wins": 217,
+    "losses": 241,
     "flats": 0
   },
   "strategies": [
+    {
+      "symbol": "SOLUSDT",
+      "base": "SOL",
+      "side": "short",
+      "side_cn": "空",
+      "label": "SOL空",
+      "open_px": 59.157,
+      "close_px": 61.192087557603685,
+      "pct": -3.4401,
+      "net_sum": -45.111958,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 7,
+      "open_t": "12-31 05:27",
+      "close_t": "12-31 08:42",
+      "open_full": "2026-12-31 05:27:52",
+      "close_full": "2026-12-31 08:42:11"
+    },
+    {
+      "symbol": "LINKUSDT",
+      "base": "LINK",
+      "side": "short",
+      "side_cn": "空",
+      "label": "LINK空",
+      "open_px": 7.366,
+      "close_px": 7.766179894179894,
+      "pct": -5.4328,
+      "net_sum": -76.753594,
+      "result": "loss",
+      "result_cn": "亏",
+      "reason": "",
+      "n_legs": 8,
+      "open_t": "12-31 02:25",
+      "close_t": "12-31 08:42",
+      "open_full": "2026-12-31 02:25:50",
+      "close_full": "2026-12-31 08:42:05"
+    },
+    {
+      "symbol": "AAVEUSDT",
+      "base": "AAVE",
+      "side": "long",
+      "side_cn": "多",
+      "label": "AAVE多",
+      "open_px": 97.12742424242425,
+      "close_px": 98.6898484848485,
+      "pct": 1.6086,
+      "net_sum": 19.850733,
+      "result": "win",
+      "result_cn": "盈",
+      "reason": "",
+      "n_legs": 7,
+      "open_t": "12-25 21:01",
+      "close_t": "12-31 08:41",
+      "open_full": "2026-12-25 21:01:14",
+      "close_full": "2026-12-31 08:41:53"
+    },
     {
       "symbol": "AAVEUSDT",
       "base": "AAVE",
@@ -8676,23 +8733,23 @@
     "不含账户名 / UID / API Key"
   ],
   "source_files": {
-    "strategies": "bitget-1-14-strategies-since-onboard-2026-12-30.json",
+    "strategies": "bitget-1-14-strategies-since-onboard-2026-12-31.json",
     "pnl": "account-since-onboard-pnl-latest.json"
   },
   "positions": {
-    "updated_at": "2026-12-30T23:50:00.920059+08:00",
+    "updated_at": "2026-12-31T23:50:00.923039+08:00",
     "futures": [
       {
-        "symbol": "AAVE",
-        "cost": 97.13,
+        "symbol": "HYPE",
+        "cost": 63.72,
         "side": "long",
         "side_cn": "多"
       },
       {
-        "symbol": "HYPE",
-        "cost": 63.64,
-        "side": "long",
-        "side_cn": "多"
+        "symbol": "LINK",
+        "cost": 7.6816,
+        "side": "short",
+        "side_cn": "空"
       }
     ],
     "spot": [
