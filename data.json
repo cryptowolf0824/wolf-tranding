@@ -1,26 +1,64 @@
 {
   "title": "Strategy Performance",
   "title_cn": "策略业绩公开页",
-  "generated_at": "2026-12-31T23:50:00.923039+08:00",
+  "generated_at": "2027-01-01T23:50:01.023231+08:00",
   "tz": "Asia/Shanghai",
   "display_rule": "strategies and aggregate PnL only; no account names, UIDs, API keys, or per-account breakdown",
   "disclaimer": "Read-only performance summary. Not financial advice. Not copy-trading signals. No API keys or account credentials are published.",
-  "position_status": "合约 HYPE多@63.72、LINK空@7.6816；现货 rSNXX",
+  "position_status": "合约 AAVE多@95.38、BTC多@49550.0、BTC空@49167.25、ETH多@1587.22、HYPE多@63.68、LINK空@7.5879、PEPE多@4e-06；现货 rSNXX",
   "scope": {
     "note_cn": "本页只展示策略明细与整体盈亏，不展示分户"
   },
   "totals": {
-    "equity": 19278.73,
+    "equity": 19209.09,
     "principal": 28638.8,
-    "net_pnl": -9360.07,
-    "return_pct": -32.68,
-    "n_strategies": 458,
-    "strategy_net_u": -19598.3492,
-    "wins": 217,
+    "net_pnl": -9429.71,
+    "return_pct": -32.93,
+    "n_strategies": 460,
+    "strategy_net_u": -19549.3491,
+    "wins": 219,
     "losses": 241,
     "flats": 0
   },
   "strategies": [
+    {
+      "symbol": "AAVEUSDT",
+      "base": "AAVE",
+      "side": "long",
+      "side_cn": "多",
+      "label": "AAVE多",
+      "open_px": 93.86182481751827,
+      "close_px": 94.80978102189782,
+      "pct": 1.0099,
+      "net_sum": 23.272067,
+      "result": "win",
+      "result_cn": "盈",
+      "reason": "",
+      "n_legs": 7,
+      "open_t": "01-01 00:15",
+      "close_t": "01-01 22:34",
+      "open_full": "2027-01-01 00:15:32",
+      "close_full": "2027-01-01 22:34:48"
+    },
+    {
+      "symbol": "LINKUSDT",
+      "base": "LINK",
+      "side": "short",
+      "side_cn": "空",
+      "label": "LINK空",
+      "open_px": 7.66,
+      "close_px": 7.539,
+      "pct": 1.5796,
+      "net_sum": 15.059769,
+      "result": "win",
+      "result_cn": "盈",
+      "reason": "",
+      "n_legs": 1,
+      "open_t": "12-31 17:30",
+      "close_t": "01-01 18:41",
+      "open_full": "2026-12-31 17:30:37",
+      "close_full": "2027-01-01 18:41:24"
+    },
     {
       "symbol": "SOLUSDT",
       "base": "SOL",
@@ -65,14 +103,14 @@
       "side": "long",
       "side_cn": "多",
       "label": "AAVE多",
-      "open_px": 97.12742424242425,
-      "close_px": 98.6898484848485,
-      "pct": 1.6086,
-      "net_sum": 19.850733,
+      "open_px": 96.95505494505495,
+      "close_px": 98.69043956043957,
+      "pct": 1.7899,
+      "net_sum": 30.51901,
       "result": "win",
       "result_cn": "盈",
       "reason": "",
-      "n_legs": 7,
+      "n_legs": 11,
       "open_t": "12-25 21:01",
       "close_t": "12-31 08:41",
       "open_full": "2026-12-25 21:01:14",
@@ -8733,23 +8771,53 @@
     "不含账户名 / UID / API Key"
   ],
   "source_files": {
-    "strategies": "bitget-1-14-strategies-since-onboard-2026-12-31.json",
+    "strategies": "bitget-1-14-strategies-since-onboard-2027-01-01.json",
     "pnl": "account-since-onboard-pnl-latest.json"
   },
   "positions": {
-    "updated_at": "2026-12-31T23:50:00.923039+08:00",
+    "updated_at": "2027-01-01T23:50:01.023231+08:00",
     "futures": [
       {
+        "symbol": "AAVE",
+        "cost": 95.38,
+        "side": "long",
+        "side_cn": "多"
+      },
+      {
+        "symbol": "BTC",
+        "cost": 49550.0,
+        "side": "long",
+        "side_cn": "多"
+      },
+      {
+        "symbol": "BTC",
+        "cost": 49167.25,
+        "side": "short",
+        "side_cn": "空"
+      },
+      {
+        "symbol": "ETH",
+        "cost": 1587.22,
+        "side": "long",
+        "side_cn": "多"
+      },
+      {
         "symbol": "HYPE",
-        "cost": 63.72,
+        "cost": 63.68,
         "side": "long",
         "side_cn": "多"
       },
       {
         "symbol": "LINK",
-        "cost": 7.6816,
+        "cost": 7.5879,
         "side": "short",
         "side_cn": "空"
+      },
+      {
+        "symbol": "PEPE",
+        "cost": 4e-06,
+        "side": "long",
+        "side_cn": "多"
       }
     ],
     "spot": [
